@@ -1,0 +1,17 @@
+*.o
+MT25058_Part_A1_Client
+MT25058_Part_A1_Server
+MT25058_Part_A2_Client
+MT25058_Part_A2_Server
+MT25058_Part_A3_Client
+MT25058_Part_A3_Server
+*.log
+perf_*.txt
+client_*.txt
+*.png
+.DS_Store
+# Keep the results CSV as it might be needed for the TA to see raw data
+# MT25058_PA02_Results.csv
+# Keep the generated plots script? Assignment says "Values must be hardcoded in the python script" 
+# and "run this matplotlib file to generate the plots during the demo". 
+# So MT25058_Part_D_Plots.py should probably stay.
